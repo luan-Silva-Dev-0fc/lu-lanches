@@ -1,4 +1,4 @@
-# Luh Lanche — Bolos Caseiros Artesanais
+# Luh Lanches Bolos Caseiros Artesanais
 
 Site interativo da **Luh Lanche** para vitrine de bolos caseiros e agendamento de encomendas via WhatsApp, com transições de cor sincronizadas a cada sabor, fluxo de encomenda em 4 etapas e página de Termos de Uso e Serviços.
 
